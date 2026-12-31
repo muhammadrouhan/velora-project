@@ -1,0 +1,1 @@
+{"name":"velora","private":true,"scripts":{"setup":"npm i --prefix server && npm i --prefix client","seed":"npm run seed --prefix server","server":"npm run dev --prefix server","client":"npm run dev --prefix client"}}

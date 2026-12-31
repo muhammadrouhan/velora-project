@@ -1,0 +1,7 @@
+@import "tailwindcss";
+body { background:#F8F5F0; color:#222; font-family:Jost,sans-serif }
+h1,h2,.logo { font-family:'Bodoni Moda',serif }
+@layer components {
+  .btn { @apply inline-block bg-[#111] text-white px-6 py-3 disabled:opacity-40 cursor-pointer }
+  .field { @apply w-full border border-neutral-300 bg-white p-3 }
+}
